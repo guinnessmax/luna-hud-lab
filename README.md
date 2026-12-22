@@ -1,3 +1,5 @@
+![Luna HUD Lab — concept illustration](assets/banner.svg)
+
 # Luna HUD Lab
 
 **Build your own heads-up display for MemoMind One.**
